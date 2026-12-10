@@ -10,6 +10,8 @@ from React front-ends and Node.js APIs to Python scrapers and data pipelines.
 **Backend** &nbsp; Node.js · Fastify · MongoDB · Zod · Python · Playwright<br>
 **Tooling** &nbsp; Vitest · ESLint · GitHub Actions · Lighthouse CI
 
+**Portfolio and case studies** &nbsp; [butcherok.github.io](https://butcherok.github.io/) &nbsp;·&nbsp; [CV (PDF)](https://butcherok.github.io/cv.pdf)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
   <img alt="" src="assets/divider-light.svg" width="100%">
@@ -32,7 +34,7 @@ and a content admin panel for non-technical staff. Built end to end — requirem
 - **Quality gates in CI** — 70+ test files, Lighthouse, colour-contrast and page-weight budgets, language and secret checks
 - **Accessible and adaptive** — mobile-first layout, keyboard navigation, light and dark themes, 80+ recorded architecture decisions
 
-**[Live site](https://butcherok.github.io/uzn-desna/)** &nbsp;·&nbsp; **[Source code](https://github.com/Butcherok/uzn-desna)** &nbsp;<sub>Astro · React · TypeScript · Fastify · MongoDB · GitHub Actions</sub>
+**[Case study](https://butcherok.github.io/work/municipal-website/)** &nbsp;·&nbsp; **[Live site](https://butcherok.github.io/uzn-desna/)** &nbsp;·&nbsp; **[Source code](https://github.com/Butcherok/uzn-desna)** &nbsp;<sub>Astro · React · TypeScript · Fastify · MongoDB · GitHub Actions</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
@@ -50,4 +52,4 @@ and a content admin panel for non-technical staff. Built end to end — requirem
   <img alt="" src="assets/divider-light.svg" width="100%">
 </picture>
 
-<sub>Kyiv, Ukraine</sub>
+<sub>Kyiv, Ukraine &nbsp;·&nbsp; <a href="https://butcherok.github.io/">butcherok.github.io</a> &nbsp;·&nbsp; <a href="mailto:roman.shkliar.dev@gmail.com">roman.shkliar.dev@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/roman-shkliar/">LinkedIn</a></sub>
