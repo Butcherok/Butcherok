@@ -41,10 +41,9 @@ and a content admin panel for non-technical staff. Built end to end — requirem
 
 ### Other work
 
-- **[prozorro-price-monitor](https://github.com/Butcherok/prozorro-price-monitor)** — Desktop tool for price research in Ukrainian public procurement &nbsp;<sub>Python · Playwright · openpyxl</sub>
 - **[movies](https://github.com/Butcherok/goit-react-hw-05-movies)** — Movie search on the TMDB API with routing and lazy-loaded pages · [demo](https://butcherok.github.io/goit-react-hw-05-movies/) &nbsp;<sub>React · React Router</sub>
-- **[news-team-project](https://github.com/vnko1/news-team-project)** — News web app, team project &nbsp;<sub>JavaScript</sub>
-- **[shop-for-gamers](https://github.com/VikaSemenchuk/shop-for-gamers)** — Landing page for a gaming store, team project &nbsp;<sub>HTML · CSS</sub>
+- **[news-team-project](https://github.com/vnko1/news-team-project)** — News web app, team project · [demo](https://vnko1.github.io/news-team-project/) &nbsp;<sub>JavaScript</sub>
+- **[shop-for-gamers](https://github.com/VikaSemenchuk/shop-for-gamers)** — Landing page for a gaming store, team project · [demo](https://vikasemenchuk.github.io/shop-for-gamers/) &nbsp;<sub>HTML · CSS</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
